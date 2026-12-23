@@ -1,0 +1,19 @@
+﻿Chi_so,Vong_49_50_SmokeTest,Vong_999_1000_Walk1_1000,Xu_huong_tot,Bien_dong
+Mean reward,-0.2,11.42,higher,Âm → Dương (+11.62)
+Mean episode length,7.8,344.97,higher,Tăng 44.2x
+Mean action noise std,0.87,0.42,lower,-51.7%
+Mean entropy loss,37.2646,16.0135,lower,-57.0%
+Episode_Reward/motion_global_anchor_pos,0.0071,0.0509,higher,Tăng 7.2x
+Episode_Reward/motion_global_anchor_ori,0.004,0.3044,higher,Tăng 76.1x
+Episode_Reward/motion_body_pos,0.0136,0.6086,higher,Tăng 44.8x
+Episode_Reward/motion_body_ori,0.0051,0.2613,higher,Tăng 51.2x
+Episode_Reward/motion_body_lin_vel,0.0028,0.3962,higher,Tăng 141.5x
+Episode_Reward/motion_body_ang_vel,0.0002,0.216,higher,Tăng 1080.0x
+Metrics/motion/error_anchor_rot,0.5779,0.2105,lower,-63.6%
+Metrics/motion/error_anchor_ang_vel,7.0618,1.8506,lower,-73.8%
+Metrics/motion/error_joint_pos,2.2849,1.5323,lower,-32.9%
+Metrics/motion/error_joint_vel,26.4308,12.788,lower,-51.6%
+Metrics/motion/error_body_ang_vel,7.7808,3.6211,lower,-53.5%
+Metrics/motion/error_anchor_pos,0.116,1.8423,lower,+1488.2%
+Episode_Termination/ee_body_pos,130.9583,1.1667,lower,-99.1%
+Episode_Termination/time_out,0.0,1.9583,higher,+1.96 (từ 0)

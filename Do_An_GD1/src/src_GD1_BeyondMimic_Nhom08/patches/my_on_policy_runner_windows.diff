@@ -1,0 +1,20 @@
+--- a/source/whole_body_tracking/whole_body_tracking/utils/my_on_policy_runner.py
++++ b/source/whole_body_tracking/whole_body_tracking/utils/my_on_policy_runner.py
+@@ -15,7 +15,7 @@ class MyOnPolicyRunner(OnPolicyRunner):
+     def save(self, path: str, infos=None):
+         super().save(path, infos)
+         policy_path = path.split("model")[0]
+-        filename = policy_path.split("/")[-2] + ".onnx"
++        filename = policy_path.replace("\\", "/").split("/")[-2] + ".onnx"
+         export_policy_as_onnx(self.alg.policy, normalizer=self.obs_normalizer, path=policy_path, filename=filename)
+         attach_onnx_metadata(self.env.unwrapped, wandb.run.name, path=policy_path, filename=filename)
+         wandb.save(policy_path + filename, base_path=os.path.dirname(policy_path))
+@@ -33,7 +33,7 @@ class MotionOnPolicyRunner(OnPolicyRunner):
+     def save(self, path: str, infos=None):
+         super().save(path, infos)
+         policy_path = path.split("model")[0]
+-        filename = policy_path.split("/")[-2] + ".onnx"
++        filename = policy_path.replace("\\", "/").split("/")[-2] + ".onnx"
+         export_policy_as_onnx(
+             self.env.unwrapped, self.alg.policy, normalizer=self.obs_normalizer, path=policy_path, filename=filename
+         )

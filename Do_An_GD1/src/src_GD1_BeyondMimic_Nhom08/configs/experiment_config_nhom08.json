@@ -1,0 +1,196 @@
+{
+  "project": {
+    "topic_code": "HR-13",
+    "title": "BeyondMimic: From Motion Tracking to Versatile Humanoid Control via Guided Diffusion",
+    "robot": "Unitree G1",
+    "course": "Học Máy (Machine Learning) — 010110103612",
+    "class": "15DHTH07",
+    "team": "Nhóm 08",
+    "instructor": "Nguyễn Tuấn Anh",
+    "stage": "Giai đoạn 1",
+    "github_repo": "https://github.com/thienduy19/15DHTH07-Team-08",
+    "members": [
+      {
+        "name": "Đào Võ Thiên Duy",
+        "mssv": "2001240103",
+        "role": "Nhóm trưởng",
+        "contribution_pct": 50
+      },
+      {
+        "name": "Trần Nguyễn Tấn Phúc",
+        "mssv": "2001240372",
+        "role": "Thành viên",
+        "contribution_pct": 50
+      },
+      {
+        "name": "Phạm Quỳnh Như",
+        "mssv": "2001240345",
+        "role": "Thành viên",
+        "contribution_pct": 0,
+        "note": "Không tham gia thực hiện"
+      }
+    ]
+  },
+  "environment": {
+    "os": "Windows 11 Home Single Language (26H2, Build 26300)",
+    "cpu": "13th Gen Intel Core i5-13500HX (14C/20T)",
+    "ram_mb": 16103,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU (7956 MB VRAM, Driver 621.40)",
+    "graphics_api": "DirectX 12 (--/app/vulkan=false)",
+    "conda_env": "E:\\beyondmimic\\env",
+    "isaac_sim": "4.5.0",
+    "isaac_lab": "2.1.0",
+    "wandb_version": "0.24.2"
+  },
+  "wandb": {
+    "workspace": "daovothienduy19-i-h-c-c-ng-th-ng",
+    "org_registry": "daovothienduy19-i-h-c-c-ng-th-ng-org",
+    "project": "beyondmimic_g1",
+    "motion_artifact": "daovothienduy19-i-h-c-c-ng-th-ng-org/wandb-registry-motions/walk1_subject1",
+    "official_run_name": "2026-12-22_22-28-55_walk1_1000",
+    "official_run_id": "5y3zsgn0",
+    "official_run_url": "https://forge.coreweave.com/wandb/daovothienduy19-i-h-c-c-ng-th-ng/beyondmimic_g1/runs/5y3zsgn0",
+    "smoke_test_run_id": "rgv9doln"
+  },
+  "hyperparameters": {
+    "task": "Tracking-Flat-G1-v0",
+    "num_envs": 1024,
+    "max_iterations": 1000,
+    "total_timesteps": 24576000,
+    "elapsed_time": "00:25:37",
+    "throughput_steps_per_sec": 16278,
+    "checkpoints": [
+      "model_0.pt",
+      "model_500.pt",
+      "model_999.pt"
+    ]
+  },
+  "comparison_metrics": [
+    {
+      "key": "mean_reward",
+      "name": "Mean reward",
+      "iter_49": -0.2,
+      "iter_999": 11.42,
+      "better": "higher"
+    },
+    {
+      "key": "mean_ep_len",
+      "name": "Mean episode length",
+      "iter_49": 7.8,
+      "iter_999": 344.97,
+      "better": "higher"
+    },
+    {
+      "key": "action_noise_std",
+      "name": "Mean action noise std",
+      "iter_49": 0.87,
+      "iter_999": 0.42,
+      "better": "lower"
+    },
+    {
+      "key": "entropy_loss",
+      "name": "Mean entropy loss",
+      "iter_49": 37.2646,
+      "iter_999": 16.0135,
+      "better": "lower"
+    },
+    {
+      "key": "rw_anchor_pos",
+      "name": "Episode_Reward/motion_global_anchor_pos",
+      "iter_49": 0.0071,
+      "iter_999": 0.0509,
+      "better": "higher"
+    },
+    {
+      "key": "rw_anchor_ori",
+      "name": "Episode_Reward/motion_global_anchor_ori",
+      "iter_49": 0.004,
+      "iter_999": 0.3044,
+      "better": "higher"
+    },
+    {
+      "key": "rw_body_pos",
+      "name": "Episode_Reward/motion_body_pos",
+      "iter_49": 0.0136,
+      "iter_999": 0.6086,
+      "better": "higher"
+    },
+    {
+      "key": "rw_body_ori",
+      "name": "Episode_Reward/motion_body_ori",
+      "iter_49": 0.0051,
+      "iter_999": 0.2613,
+      "better": "higher"
+    },
+    {
+      "key": "rw_body_lin_vel",
+      "name": "Episode_Reward/motion_body_lin_vel",
+      "iter_49": 0.0028,
+      "iter_999": 0.3962,
+      "better": "higher"
+    },
+    {
+      "key": "rw_body_ang_vel",
+      "name": "Episode_Reward/motion_body_ang_vel",
+      "iter_49": 0.0002,
+      "iter_999": 0.216,
+      "better": "higher"
+    },
+    {
+      "key": "err_anchor_rot",
+      "name": "Metrics/motion/error_anchor_rot",
+      "iter_49": 0.5779,
+      "iter_999": 0.2105,
+      "better": "lower"
+    },
+    {
+      "key": "err_anchor_ang_vel",
+      "name": "Metrics/motion/error_anchor_ang_vel",
+      "iter_49": 7.0618,
+      "iter_999": 1.8506,
+      "better": "lower"
+    },
+    {
+      "key": "err_joint_pos",
+      "name": "Metrics/motion/error_joint_pos",
+      "iter_49": 2.2849,
+      "iter_999": 1.5323,
+      "better": "lower"
+    },
+    {
+      "key": "err_joint_vel",
+      "name": "Metrics/motion/error_joint_vel",
+      "iter_49": 26.4308,
+      "iter_999": 12.788,
+      "better": "lower"
+    },
+    {
+      "key": "err_body_ang_vel",
+      "name": "Metrics/motion/error_body_ang_vel",
+      "iter_49": 7.7808,
+      "iter_999": 3.6211,
+      "better": "lower"
+    },
+    {
+      "key": "err_anchor_pos",
+      "name": "Metrics/motion/error_anchor_pos",
+      "iter_49": 0.116,
+      "iter_999": 1.8423,
+      "better": "lower"
+    },
+    {
+      "key": "term_ee_body_pos",
+      "name": "Episode_Termination/ee_body_pos",
+      "iter_49": 130.9583,
+      "iter_999": 1.1667,
+      "better": "lower"
+    },
+    {
+      "key": "term_time_out",
+      "name": "Episode_Termination/time_out",
+      "iter_49": 0.0,
+      "iter_999": 1.9583,
+      "better": "higher"
+    }
+  ]
+}
